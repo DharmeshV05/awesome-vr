@@ -118,6 +118,7 @@
 - CNET
 - [ [RoadToVR](https://www.roadtovr.com/) ]
 - [ [UploadVR](https://uploadvr.com/) ]
+- [visionOS.fan](https://visionos.fan/) - Weekly Apple Vision Pro & visionOS newsletter (1,200+ subscribers) covering updates, apps, open-source tools, and free community submissions.
 
 ## Timeline
 
